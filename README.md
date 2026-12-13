@@ -13,10 +13,10 @@ A Python script I wrote to look at how a small portfolio of shares performs comp
 
 ## The portfolio
 
-Shares: [your tickers]
-Weights: [equal weight, or your weights]
+Shares: Nvidia, JP Morgan, Caterpillar and Amazon
+Weights: equal weight (0.25 each)
 Benchmark: S&P 500
-Period: [start date] to [end date]
+Period: 01/01/2021 to Today
 
 ## Results
 
@@ -24,9 +24,9 @@ Period: [start date] to [end date]
 
 What I found:
 
-- [e.g. The portfolio returned X% a year compared with Y% for the S&P 500]
-- [e.g. NVDA was the most volatile share, and had the biggest fall from its peak]
-- [e.g. NVDA and MSFT moved together the most]
+- **Strong risk-adjusted outperformance:** The portfolio returned 27.5% a year against 11.5% for the S&P 500. Its Sharpe ratio was 0.88, almost double the benchmark's 0.45. An investment of 100 grew to roughly 420, while the same amount in the index reached about 190.
+- **Higher market risk, driven mainly by NVDA:** The portfolio's beta was 1.41 and its maximum drawdown was -38.9%, compared with -25.4% for the benchmark. Most of the worst fall came in the 2022 sell-off. NVDA added the most return (47.0% a year) and the most risk (beta 2.21, drawdown -66.3%). AMZN gave the weakest risk-adjusted return, with a Sharpe ratio of 0.12.
+- **Diversification reduced risk:** Pairwise correlations between the four stocks were moderate, between 0.27 and 0.51. As a result, portfolio volatility (26.6%) was lower than that of AMZN, CAT or NVDA on its own, and the portfolio's drawdown was much smaller than any of those three (-52% to -66%).
 
 The full numbers are in `portfolio_summary.csv`.
 
@@ -54,9 +54,4 @@ It saves `portfolio_chart.png` and `portfolio_summary.csv` in the same folder.
 - I used one fixed risk-free rate for the whole period
 - It's a small number of shares, so it's only a rough picture
 
-## Next steps
 
-- Try monthly rebalancing
-- Compare different weightings
-
-This is a university project for learning, not investment advice.
