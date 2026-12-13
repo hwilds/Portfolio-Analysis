@@ -6,7 +6,7 @@ A Python script I wrote to look at how a small portfolio of shares performs comp
 
 - Downloads share prices from Yahoo Finance
 - Works out daily returns for each share and for the portfolio
-- Compares the portfolio with the S&P 500
+- Compares the portfolio with the S&P 500, or a benchmark of your choice
 - Calculates return, volatility, Sharpe ratio, maximum drawdown and beta
 - Shows how closely the shares move together (correlation)
 - Saves a chart and a summary table
