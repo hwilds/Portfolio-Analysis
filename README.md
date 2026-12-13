@@ -14,8 +14,11 @@ A Python script I wrote to look at how a small portfolio of shares performs comp
 ## The portfolio
 
 Shares: Nvidia, JP Morgan, Caterpillar and Amazon
+
 Weights: equal weight (0.25 each)
+
 Benchmark: S&P 500
+
 Period: 01/01/2021 to Today
 
 ## Results
